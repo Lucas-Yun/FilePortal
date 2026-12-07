@@ -1,6 +1,12 @@
-# FilePortal
+<div align="center">
+  <img src="docs/logo.svg" width="120" alt="FileVerse / FilePortal logo">
+
+# FileVerse · FilePortal
 
 **把电脑上的一个文件夹，变成一个可以分享的网页文件库。**
+
+Self-hosted web portal for local file sharing, preview, ZIP download, upload, recycle bin and role-based access.
+
 纯 Python 标准库 · 单文件启动 · 免数据库 / 免 Docker / 免 Node.js
 
 [![Release](https://img.shields.io/github/v/release/Lucas-Yun/FilePortal?display_name=tag)](https://github.com/Lucas-Yun/FilePortal/releases/latest)
@@ -10,6 +16,33 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Linux-555.svg)]()
 [![Security Policy](https://img.shields.io/badge/security-policy-0f6fbd.svg)](SECURITY.md)
 [![Contributions](https://img.shields.io/badge/contributions-welcome-2ea44f.svg)](CONTRIBUTING.md)
+
+[English Overview](#english-overview) · [中文说明](#这是什么)
+</div>
+
+## English Overview
+
+**FileVerse / FilePortal** is a lightweight, self-hosted web portal that turns one local folder into a shareable file library. It runs on the Python 3.10+ standard library only, with no database, Docker or Node.js runtime.
+
+### What it does
+
+- Login by name and password; per-person rules support permissions and visible subfolders.
+- Browse, recursive search, sorting, pagination, image/video/audio/PDF/text preview, upload, download, ZIP packaging, rename, move and recycle bin.
+- Cloud accounts with registration approval, avatar, private workspace and quota; online users and operation logs.
+- Role-based access, allow/block lists, blocked paths, signed download links, brute-force protection and local-first data storage.
+- Windows single-file EXE and Linux launcher package; built-in Chinese/English UI.
+
+### Quick start
+
+- **Windows:** download `FilePortal-Windows-x64.exe`, run it, open `http://127.0.0.1:8000`, sign in as `Admin` / `ChangeMe_Admin`, then change the password.
+- **Linux:** extract `FilePortal-Linux.zip`, run `./launcher.sh`, then open the local address shown by the launcher.
+- **Source:** `python app/app.py --root /path/to/files`.
+
+### Search terms
+
+FilePortal, FileVerse, file portal, file sharing, file transfer, local web file manager, self-hosted file server, file upload, file download, ZIP download, online preview, role-based access, 网页文件库, 文件传输, 文件分享, 本地文件服务器.
+
+---
 
 > **下载即用**
 > - Windows 10 / 11（x64）单文件版：[FilePortal-Windows-x64.exe](https://github.com/Lucas-Yun/FilePortal/releases/latest/download/FilePortal-Windows-x64.exe)
@@ -49,7 +82,7 @@
 
 ## 这是什么
 
-FilePortal 把本机或服务器上的**一个目录**映射成网页文件库。别人用浏览器打开你给的地址，用「姓名 + 密码」登录，就能按你分配的权限浏览、上传、下载、预览和打包——不需要装客户端，也不需要你搭一套网盘。
+FileVerse（项目仓库与运行名仍为 FilePortal）把本机或服务器上的**一个目录**映射成网页文件库。别人用浏览器打开你给的地址，用「姓名 + 密码」登录，就能按你分配的权限浏览、上传、下载、预览和打包——不需要装客户端，也不需要你搭一套网盘。
 
 **它适合：**
 

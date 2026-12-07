@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FileVerse FilePortal logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4f86"/>
+      <stop offset="0.48" stop-color="#1279b8"/>
+      <stop offset="1" stop-color="#0d95a6"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e7f5fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="170" fill="#ffffff" opacity="0.10"/>
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="10"/>
+  <path d="M146 184h70l30 30h116a30 30 0 0 1 30 30v86a30 30 0 0 1-30 30H146a30 30 0 0 1-30-30v-116a30 30 0 0 1 30-30z" fill="url(#sheet)"/>
+  <path d="M126 224h266" stroke="#0d95a6" stroke-width="18" stroke-linecap="round" opacity="0.22"/>
+  <path d="M256 174v86" stroke="#0b4f86" stroke-width="20" stroke-linecap="round"/>
+  <path d="M220 206l36-36 36 36" fill="none" stroke="#0b4f86" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 338v-86" stroke="#0d95a6" stroke-width="20" stroke-linecap="round"/>
+  <path d="M220 286l36 36 36-36" fill="none" stroke="#0d95a6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="158" cy="158" r="18" fill="#ffffff" opacity="0.22"/>
+  <circle cx="360" cy="350" r="24" fill="#ffffff" opacity="0.14"/>
+</svg>
